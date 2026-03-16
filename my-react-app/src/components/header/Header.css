@@ -1,0 +1,16 @@
+.navbar {
+  /* you can override bootstrap colors or spacing here */
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.btn-primary {
+  font-weight: bold;
+}
+
+.container-fluid {
+  margin-left: 10px;
+  margin-right: 10px;
+}

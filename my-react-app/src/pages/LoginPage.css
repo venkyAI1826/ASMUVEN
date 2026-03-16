@@ -1,0 +1,8 @@
+.login-page {
+  padding-top: 2rem;
+}
+
+.login-page form {
+  max-width: 400px;
+  margin: 0 auto;
+}

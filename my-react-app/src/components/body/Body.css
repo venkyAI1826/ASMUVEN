@@ -1,0 +1,9 @@
+.body-container {
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.body-container-fixed {
+  min-height: 0;
+  overflow: hidden;
+}

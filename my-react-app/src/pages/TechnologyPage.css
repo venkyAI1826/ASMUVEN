@@ -1,0 +1,199 @@
+.technology-page {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  overflow: hidden;
+}
+
+.technology-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.technology-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  padding: 1.5rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 16px;
+  background: #f8fbff;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.technology-sidebar h1 {
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+  color: #102a43;
+}
+
+.technology-sidebar-copy {
+  margin-bottom: 1.25rem;
+  font-size: 0.88rem;
+  color: #486581;
+  line-height: 1.6;
+}
+
+.technology-question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+}
+
+.technology-question-button {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: left;
+  color: #102a43;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.technology-question-button:hover,
+.technology-question-button.is-active {
+  border-color: #0b5cab;
+  box-shadow: 0 10px 22px rgba(11, 92, 171, 0.12);
+  transform: translateY(-2px);
+}
+
+.technology-question-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background-color: #d9f0ff;
+  color: #0b5cab;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.technology-question-text {
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.technology-content {
+  display: flex;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+
+.technology-panel {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+.technology-panel-full {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  min-height: 100%;
+}
+
+.technology-content-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+}
+
+.technology-label {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background-color: #d9f0ff;
+  color: #0b5cab;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.technology-panel h1 {
+  margin-bottom: 1rem;
+  color: #102a43;
+}
+
+.technology-panel h2 {
+  margin-bottom: 1rem;
+  color: #102a43;
+}
+
+.technology-panel p {
+  margin-bottom: 1.5rem;
+  color: #486581;
+  line-height: 1.6;
+}
+
+.technology-code-block {
+  margin: 0 0 1.25rem;
+  padding: 0.9rem;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  background-color: #f4f8fb;
+  color: #102a43;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.technology-link {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border-radius: 10px;
+  background-color: #0b5cab;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.technology-link-small {
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+}
+
+.technology-link:hover {
+  background-color: #084b8a;
+}
+
+@media (max-width: 991px) {
+  .technology-layout {
+    grid-template-columns: 1fr;
+    overflow: hidden;
+  }
+
+  .technology-page {
+    overflow: hidden;
+  }
+}
